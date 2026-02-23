@@ -15,7 +15,9 @@ use App\Http\Controllers\AttendanceController;
 |--------------------------------------------------------------------------
 | LOGIN / LOGOUT
 |--------------------------------------------------------------------------
+Chnage password routes are defined in the admin group since only admins can change passwords
 */
+
 
 Route::get('/login', [LoginController::class, 'showLogin'])
     ->name('login')
