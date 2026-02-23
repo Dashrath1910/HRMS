@@ -1,0 +1,2347 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=0"
+    />
+    <meta name="description" content="Smarthr - Bootstrap Admin Template" />
+    <meta
+      name="keywords"
+      content="admin, estimates, bootstrap, business, html5, responsive, Projects"
+    />
+    <meta
+      name="author"
+      content="Dreams technologies - Bootstrap Admin Template"
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Smarthr Admin Template</title>
+
+    <!-- Favicon -->
+    <link
+      rel="shortcut icon"
+      type="image/x-icon"
+      href="https://smarthr.dreamstechnologies.com/laravel/template/public/build/img/favicon.png"
+    />
+
+    <!-- Apple Touch Icon -->
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="https://smarthr.dreamstechnologies.com/laravel/template/public/build/img/apple-touch-icon.png"
+    />
+
+    <!-- Theme Script js -->
+    <script
+      src="./Smarthr Admin Template_files/theme-script.js.download"
+      type="text/javascript"
+    ></script>
+
+    <!-- Bootstrap CSS -->
+    <link
+      rel="stylesheet"
+      href="./Smarthr Admin Template_files/css/bootstrap.min.css"
+    />
+
+    <!-- Feather CSS -->
+    <link
+      rel="stylesheet"
+      href="./Smarthr Admin Template_files/css/feather.css"
+    />
+
+    <!-- Tabler Icon CSS -->
+    <link
+      rel="stylesheet"
+      href="./Smarthr Admin Template_files/css/tabler-icons.css"
+    />
+
+    <!-- Select2 CSS -->
+    <link
+      rel="stylesheet"
+      href="./Smarthr Admin Template_files/css/select2.min.css"
+    />
+
+    <!-- Fontawesome CSS -->
+    <link
+      rel="stylesheet"
+      href="./Smarthr Admin Template_files/css/fontawesome.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="./Smarthr Admin Template_files/css/all.min.css"
+    />
+
+    <!-- Color Picker Css -->
+    <link
+      rel="stylesheet"
+      href="./Smarthr Admin Template_files/css/flatpickr.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="./Smarthr Admin Template_files/css/nano.min.css"
+    />
+
+    <!-- Daterangepikcer CSS -->
+    <link
+      rel="stylesheet"
+      href="./Smarthr Admin Template_files/css/daterangepicker.css"
+    />
+
+    <!-- Datatable CSS -->
+    <link
+      rel="stylesheet"
+      href="./Smarthr Admin Template_files/css/dataTables.bootstrap5.min.css"
+    />
+
+    <!-- Summernote CSS -->
+    <link
+      rel="stylesheet"
+      href="./Smarthr Admin Template_files/css/summernote-lite.min.css"
+    />
+
+    <!-- Datetimepicker CSS -->
+    <link
+      rel="stylesheet"
+      href="./Smarthr Admin Template_files/css/bootstrap-datetimepicker.min.css"
+    />
+
+    <!-- Bootstrap Tagsinput CSS -->
+    <link
+      rel="stylesheet"
+      href="./Smarthr Admin Template_files/css/bootstrap-tagsinput.css"
+    />
+
+    <!-- Main CSS -->
+    <link
+      rel="stylesheet"
+      href="./Smarthr Admin Template_files/css/style.css"
+    />
+    <link
+      type="text/css"
+      rel="stylesheet"
+      href="chrome-extension://fheoggkfdfchfphceeifdbepaooicaho/css/mcafee_fonts.css"
+    />
+    <style id="apexcharts-css">
+      @keyframes opaque {
+        0% {
+          opacity: 0;
+        }
+
+        to {
+          opacity: 1;
+        }
+      }
+
+      @keyframes resizeanim {
+        0%,
+        to {
+          opacity: 0;
+        }
+      }
+
+      .apexcharts-canvas {
+        position: relative;
+        direction: ltr !important;
+        user-select: none;
+      }
+
+      .apexcharts-canvas ::-webkit-scrollbar {
+        -webkit-appearance: none;
+        width: 6px;
+      }
+
+      .apexcharts-canvas ::-webkit-scrollbar-thumb {
+        border-radius: 4px;
+        background-color: rgba(0, 0, 0, 0.5);
+        box-shadow: 0 0 1px rgba(255, 255, 255, 0.5);
+        -webkit-box-shadow: 0 0 1px rgba(255, 255, 255, 0.5);
+      }
+
+      .apexcharts-inner {
+        position: relative;
+      }
+
+      .apexcharts-text tspan {
+        font-family: inherit;
+      }
+
+      rect.legend-mouseover-inactive,
+      .legend-mouseover-inactive rect,
+      .legend-mouseover-inactive path,
+      .legend-mouseover-inactive circle,
+      .legend-mouseover-inactive line,
+      .legend-mouseover-inactive text.apexcharts-yaxis-title-text,
+      .legend-mouseover-inactive text.apexcharts-yaxis-label {
+        transition: 0.15s ease all;
+        opacity: 0.2;
+      }
+
+      .apexcharts-legend-text {
+        padding-left: 15px;
+        margin-left: -15px;
+      }
+
+      .apexcharts-series-collapsed {
+        opacity: 0;
+      }
+
+      .apexcharts-tooltip {
+        border-radius: 5px;
+        box-shadow: 2px 2px 6px -4px #999;
+        cursor: default;
+        font-size: 14px;
+        left: 62px;
+        opacity: 0;
+        pointer-events: none;
+        position: absolute;
+        top: 20px;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        white-space: nowrap;
+        z-index: 12;
+        transition: 0.15s ease all;
+      }
+
+      .apexcharts-tooltip.apexcharts-active {
+        opacity: 1;
+        transition: 0.15s ease all;
+      }
+
+      .apexcharts-tooltip.apexcharts-theme-light {
+        border: 1px solid #e3e3e3;
+        background: rgba(255, 255, 255, 0.96);
+      }
+
+      .apexcharts-tooltip.apexcharts-theme-dark {
+        color: #fff;
+        background: rgba(30, 30, 30, 0.8);
+      }
+
+      .apexcharts-tooltip * {
+        font-family: inherit;
+      }
+
+      .apexcharts-tooltip-title {
+        padding: 6px;
+        font-size: 15px;
+        margin-bottom: 4px;
+      }
+
+      .apexcharts-tooltip.apexcharts-theme-light .apexcharts-tooltip-title {
+        background: #eceff1;
+        border-bottom: 1px solid #ddd;
+      }
+
+      .apexcharts-tooltip.apexcharts-theme-dark .apexcharts-tooltip-title {
+        background: rgba(0, 0, 0, 0.7);
+        border-bottom: 1px solid #333;
+      }
+
+      .apexcharts-tooltip-text-goals-value,
+      .apexcharts-tooltip-text-y-value,
+      .apexcharts-tooltip-text-z-value {
+        display: inline-block;
+        margin-left: 5px;
+        font-weight: 600;
+      }
+
+      .apexcharts-tooltip-text-goals-label:empty,
+      .apexcharts-tooltip-text-goals-value:empty,
+      .apexcharts-tooltip-text-y-label:empty,
+      .apexcharts-tooltip-text-y-value:empty,
+      .apexcharts-tooltip-text-z-value:empty,
+      .apexcharts-tooltip-title:empty {
+        display: none;
+      }
+
+      .apexcharts-tooltip-text-goals-label,
+      .apexcharts-tooltip-text-goals-value {
+        padding: 6px 0 5px;
+      }
+
+      .apexcharts-tooltip-goals-group,
+      .apexcharts-tooltip-text-goals-label,
+      .apexcharts-tooltip-text-goals-value {
+        display: flex;
+      }
+
+      .apexcharts-tooltip-text-goals-label:not(:empty),
+      .apexcharts-tooltip-text-goals-value:not(:empty) {
+        margin-top: -6px;
+      }
+
+      .apexcharts-tooltip-marker {
+        display: inline-block;
+        position: relative;
+        width: 16px;
+        height: 16px;
+        font-size: 16px;
+        line-height: 16px;
+        margin-right: 4px;
+        text-align: center;
+        vertical-align: middle;
+        color: inherit;
+      }
+
+      .apexcharts-tooltip-marker::before {
+        content: "";
+        display: inline-block;
+        width: 100%;
+        text-align: center;
+        color: currentcolor;
+        text-rendering: optimizeLegibility;
+        -webkit-font-smoothing: antialiased;
+        font-size: 26px;
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 14px;
+        font-weight: 900;
+      }
+
+      .apexcharts-tooltip-marker[shape="circle"]::before {
+        content: "\25CF";
+      }
+
+      .apexcharts-tooltip-marker[shape="square"]::before,
+      .apexcharts-tooltip-marker[shape="rect"]::before {
+        content: "\25A0";
+        transform: translate(-1px, -2px);
+      }
+
+      .apexcharts-tooltip-marker[shape="line"]::before {
+        content: "\2500";
+      }
+
+      .apexcharts-tooltip-marker[shape="diamond"]::before {
+        content: "\25C6";
+        font-size: 28px;
+      }
+
+      .apexcharts-tooltip-marker[shape="triangle"]::before {
+        content: "\25B2";
+        font-size: 22px;
+      }
+
+      .apexcharts-tooltip-marker[shape="cross"]::before {
+        content: "\2715";
+        font-size: 18px;
+      }
+
+      .apexcharts-tooltip-marker[shape="plus"]::before {
+        content: "\2715";
+        transform: rotate(45deg) translate(-1px, -1px);
+        font-size: 18px;
+      }
+
+      .apexcharts-tooltip-marker[shape="star"]::before {
+        content: "\2605";
+        font-size: 18px;
+      }
+
+      .apexcharts-tooltip-marker[shape="sparkle"]::before {
+        content: "\2726";
+        font-size: 20px;
+      }
+
+      .apexcharts-tooltip-series-group {
+        padding: 0 10px;
+        display: none;
+        text-align: left;
+        justify-content: left;
+        align-items: center;
+      }
+
+      .apexcharts-tooltip-series-group.apexcharts-active
+        .apexcharts-tooltip-marker {
+        opacity: 1;
+      }
+
+      .apexcharts-tooltip-series-group.apexcharts-active,
+      .apexcharts-tooltip-series-group:last-child {
+        padding-bottom: 4px;
+      }
+
+      .apexcharts-tooltip-y-group {
+        padding: 6px 0 5px;
+      }
+
+      .apexcharts-custom-tooltip,
+      .apexcharts-tooltip-box {
+        padding: 4px 8px;
+      }
+
+      .apexcharts-tooltip-boxPlot {
+        display: flex;
+        flex-direction: column-reverse;
+      }
+
+      .apexcharts-tooltip-box > div {
+        margin: 4px 0;
+      }
+
+      .apexcharts-tooltip-box span.value {
+        font-weight: 700;
+      }
+
+      .apexcharts-tooltip-rangebar {
+        padding: 5px 8px;
+      }
+
+      .apexcharts-tooltip-rangebar .category {
+        font-weight: 600;
+        color: #777;
+      }
+
+      .apexcharts-tooltip-rangebar .series-name {
+        font-weight: 700;
+        display: block;
+        margin-bottom: 5px;
+      }
+
+      .apexcharts-xaxistooltip,
+      .apexcharts-yaxistooltip {
+        opacity: 0;
+        pointer-events: none;
+        color: #373d3f;
+        font-size: 13px;
+        text-align: center;
+        border-radius: 2px;
+        position: absolute;
+        z-index: 10;
+        background: #eceff1;
+        border: 1px solid #90a4ae;
+      }
+
+      .apexcharts-xaxistooltip {
+        padding: 9px 10px;
+        transition: 0.15s ease all;
+      }
+
+      .apexcharts-xaxistooltip.apexcharts-theme-dark {
+        background: rgba(0, 0, 0, 0.7);
+        border: 1px solid rgba(0, 0, 0, 0.5);
+        color: #fff;
+      }
+
+      .apexcharts-xaxistooltip:after,
+      .apexcharts-xaxistooltip:before {
+        left: 50%;
+        border: solid transparent;
+        content: " ";
+        height: 0;
+        width: 0;
+        position: absolute;
+        pointer-events: none;
+      }
+
+      .apexcharts-xaxistooltip:after {
+        border-color: transparent;
+        border-width: 6px;
+        margin-left: -6px;
+      }
+
+      .apexcharts-xaxistooltip:before {
+        border-color: transparent;
+        border-width: 7px;
+        margin-left: -7px;
+      }
+
+      .apexcharts-xaxistooltip-bottom:after,
+      .apexcharts-xaxistooltip-bottom:before {
+        bottom: 100%;
+      }
+
+      .apexcharts-xaxistooltip-top:after,
+      .apexcharts-xaxistooltip-top:before {
+        top: 100%;
+      }
+
+      .apexcharts-xaxistooltip-bottom:after {
+        border-bottom-color: #eceff1;
+      }
+
+      .apexcharts-xaxistooltip-bottom:before {
+        border-bottom-color: #90a4ae;
+      }
+
+      .apexcharts-xaxistooltip-bottom.apexcharts-theme-dark:after,
+      .apexcharts-xaxistooltip-bottom.apexcharts-theme-dark:before {
+        border-bottom-color: rgba(0, 0, 0, 0.5);
+      }
+
+      .apexcharts-xaxistooltip-top:after {
+        border-top-color: #eceff1;
+      }
+
+      .apexcharts-xaxistooltip-top:before {
+        border-top-color: #90a4ae;
+      }
+
+      .apexcharts-xaxistooltip-top.apexcharts-theme-dark:after,
+      .apexcharts-xaxistooltip-top.apexcharts-theme-dark:before {
+        border-top-color: rgba(0, 0, 0, 0.5);
+      }
+
+      .apexcharts-xaxistooltip.apexcharts-active {
+        opacity: 1;
+        transition: 0.15s ease all;
+      }
+
+      .apexcharts-yaxistooltip {
+        padding: 4px 10px;
+      }
+
+      .apexcharts-yaxistooltip.apexcharts-theme-dark {
+        background: rgba(0, 0, 0, 0.7);
+        border: 1px solid rgba(0, 0, 0, 0.5);
+        color: #fff;
+      }
+
+      .apexcharts-yaxistooltip:after,
+      .apexcharts-yaxistooltip:before {
+        top: 50%;
+        border: solid transparent;
+        content: " ";
+        height: 0;
+        width: 0;
+        position: absolute;
+        pointer-events: none;
+      }
+
+      .apexcharts-yaxistooltip:after {
+        border-color: transparent;
+        border-width: 6px;
+        margin-top: -6px;
+      }
+
+      .apexcharts-yaxistooltip:before {
+        border-color: transparent;
+        border-width: 7px;
+        margin-top: -7px;
+      }
+
+      .apexcharts-yaxistooltip-left:after,
+      .apexcharts-yaxistooltip-left:before {
+        left: 100%;
+      }
+
+      .apexcharts-yaxistooltip-right:after,
+      .apexcharts-yaxistooltip-right:before {
+        right: 100%;
+      }
+
+      .apexcharts-yaxistooltip-left:after {
+        border-left-color: #eceff1;
+      }
+
+      .apexcharts-yaxistooltip-left:before {
+        border-left-color: #90a4ae;
+      }
+
+      .apexcharts-yaxistooltip-left.apexcharts-theme-dark:after,
+      .apexcharts-yaxistooltip-left.apexcharts-theme-dark:before {
+        border-left-color: rgba(0, 0, 0, 0.5);
+      }
+
+      .apexcharts-yaxistooltip-right:after {
+        border-right-color: #eceff1;
+      }
+
+      .apexcharts-yaxistooltip-right:before {
+        border-right-color: #90a4ae;
+      }
+
+      .apexcharts-yaxistooltip-right.apexcharts-theme-dark:after,
+      .apexcharts-yaxistooltip-right.apexcharts-theme-dark:before {
+        border-right-color: rgba(0, 0, 0, 0.5);
+      }
+
+      .apexcharts-yaxistooltip.apexcharts-active {
+        opacity: 1;
+      }
+
+      .apexcharts-yaxistooltip-hidden {
+        display: none;
+      }
+
+      .apexcharts-xcrosshairs,
+      .apexcharts-ycrosshairs {
+        pointer-events: none;
+        opacity: 0;
+        transition: 0.15s ease all;
+      }
+
+      .apexcharts-xcrosshairs.apexcharts-active,
+      .apexcharts-ycrosshairs.apexcharts-active {
+        opacity: 1;
+        transition: 0.15s ease all;
+      }
+
+      .apexcharts-ycrosshairs-hidden {
+        opacity: 0;
+      }
+
+      .apexcharts-selection-rect {
+        cursor: move;
+      }
+
+      .svg_select_shape {
+        stroke-width: 1;
+        stroke-dasharray: 10 10;
+        stroke: black;
+        stroke-opacity: 0.1;
+        pointer-events: none;
+        fill: none;
+      }
+
+      .svg_select_handle {
+        stroke-width: 3;
+        stroke: black;
+        fill: none;
+      }
+
+      .svg_select_handle_r {
+        cursor: e-resize;
+      }
+
+      .svg_select_handle_l {
+        cursor: w-resize;
+      }
+
+      .apexcharts-svg.apexcharts-zoomable.hovering-zoom {
+        cursor: crosshair;
+      }
+
+      .apexcharts-svg.apexcharts-zoomable.hovering-pan {
+        cursor: move;
+      }
+
+      .apexcharts-menu-icon,
+      .apexcharts-pan-icon,
+      .apexcharts-reset-icon,
+      .apexcharts-selection-icon,
+      .apexcharts-toolbar-custom-icon,
+      .apexcharts-zoom-icon,
+      .apexcharts-zoomin-icon,
+      .apexcharts-zoomout-icon {
+        cursor: pointer;
+        width: 20px;
+        height: 20px;
+        line-height: 24px;
+        color: #6e8192;
+        text-align: center;
+      }
+
+      .apexcharts-menu-icon svg,
+      .apexcharts-reset-icon svg,
+      .apexcharts-zoom-icon svg,
+      .apexcharts-zoomin-icon svg,
+      .apexcharts-zoomout-icon svg {
+        fill: #6e8192;
+      }
+
+      .apexcharts-selection-icon svg {
+        fill: #444;
+        transform: scale(0.76);
+      }
+
+      .apexcharts-theme-dark .apexcharts-menu-icon svg,
+      .apexcharts-theme-dark .apexcharts-pan-icon svg,
+      .apexcharts-theme-dark .apexcharts-reset-icon svg,
+      .apexcharts-theme-dark .apexcharts-selection-icon svg,
+      .apexcharts-theme-dark .apexcharts-toolbar-custom-icon svg,
+      .apexcharts-theme-dark .apexcharts-zoom-icon svg,
+      .apexcharts-theme-dark .apexcharts-zoomin-icon svg,
+      .apexcharts-theme-dark .apexcharts-zoomout-icon svg {
+        fill: #f3f4f5;
+      }
+
+      .apexcharts-canvas .apexcharts-reset-zoom-icon.apexcharts-selected svg,
+      .apexcharts-canvas .apexcharts-selection-icon.apexcharts-selected svg,
+      .apexcharts-canvas .apexcharts-zoom-icon.apexcharts-selected svg {
+        fill: #008ffb;
+      }
+
+      .apexcharts-theme-light .apexcharts-menu-icon:hover svg,
+      .apexcharts-theme-light .apexcharts-reset-icon:hover svg,
+      .apexcharts-theme-light
+        .apexcharts-selection-icon:not(.apexcharts-selected):hover
+        svg,
+      .apexcharts-theme-light
+        .apexcharts-zoom-icon:not(.apexcharts-selected):hover
+        svg,
+      .apexcharts-theme-light .apexcharts-zoomin-icon:hover svg,
+      .apexcharts-theme-light .apexcharts-zoomout-icon:hover svg {
+        fill: #333;
+      }
+
+      .apexcharts-menu-icon,
+      .apexcharts-selection-icon {
+        position: relative;
+      }
+
+      .apexcharts-reset-icon {
+        margin-left: 5px;
+      }
+
+      .apexcharts-menu-icon,
+      .apexcharts-reset-icon,
+      .apexcharts-zoom-icon {
+        transform: scale(0.85);
+      }
+
+      .apexcharts-zoomin-icon,
+      .apexcharts-zoomout-icon {
+        transform: scale(0.7);
+      }
+
+      .apexcharts-zoomout-icon {
+        margin-right: 3px;
+      }
+
+      .apexcharts-pan-icon {
+        transform: scale(0.62);
+        position: relative;
+        left: 1px;
+        top: 0;
+      }
+
+      .apexcharts-pan-icon svg {
+        fill: #fff;
+        stroke: #6e8192;
+        stroke-width: 2;
+      }
+
+      .apexcharts-pan-icon.apexcharts-selected svg {
+        stroke: #008ffb;
+      }
+
+      .apexcharts-pan-icon:not(.apexcharts-selected):hover svg {
+        stroke: #333;
+      }
+
+      .apexcharts-toolbar {
+        position: absolute;
+        z-index: 11;
+        max-width: 176px;
+        text-align: right;
+        border-radius: 3px;
+        padding: 0 6px 2px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .apexcharts-menu {
+        background: #fff;
+        position: absolute;
+        top: 100%;
+        border: 1px solid #ddd;
+        border-radius: 3px;
+        padding: 3px;
+        right: 10px;
+        opacity: 0;
+        min-width: 110px;
+        transition: 0.15s ease all;
+        pointer-events: none;
+      }
+
+      .apexcharts-menu.apexcharts-menu-open {
+        opacity: 1;
+        pointer-events: all;
+        transition: 0.15s ease all;
+      }
+
+      .apexcharts-menu-item {
+        padding: 6px 7px;
+        font-size: 12px;
+        cursor: pointer;
+      }
+
+      .apexcharts-theme-light .apexcharts-menu-item:hover {
+        background: #eee;
+      }
+
+      .apexcharts-theme-dark .apexcharts-menu {
+        background: rgba(0, 0, 0, 0.7);
+        color: #fff;
+      }
+
+      @media screen and (min-width: 768px) {
+        .apexcharts-canvas:hover .apexcharts-toolbar {
+          opacity: 1;
+        }
+      }
+
+      .apexcharts-canvas .apexcharts-element-hidden,
+      .apexcharts-datalabel.apexcharts-element-hidden,
+      .apexcharts-hide .apexcharts-series-points {
+        opacity: 0;
+      }
+
+      .apexcharts-hidden-element-shown {
+        opacity: 1;
+        transition: 0.25s ease all;
+      }
+
+      .apexcharts-datalabel,
+      .apexcharts-datalabel-label,
+      .apexcharts-datalabel-value,
+      .apexcharts-datalabels,
+      .apexcharts-pie-label {
+        cursor: default;
+        pointer-events: none;
+      }
+
+      .apexcharts-pie-label-delay {
+        opacity: 0;
+        animation-name: opaque;
+        animation-duration: 0.3s;
+        animation-fill-mode: forwards;
+        animation-timing-function: ease;
+      }
+
+      .apexcharts-radialbar-label {
+        cursor: pointer;
+      }
+
+      .apexcharts-annotation-rect,
+      .apexcharts-area-series .apexcharts-area,
+      .apexcharts-gridline,
+      .apexcharts-line,
+      .apexcharts-point-annotation-label,
+      .apexcharts-radar-series path:not(.apexcharts-marker),
+      .apexcharts-radar-series polygon,
+      .apexcharts-toolbar svg,
+      .apexcharts-tooltip .apexcharts-marker,
+      .apexcharts-xaxis-annotation-label,
+      .apexcharts-yaxis-annotation-label,
+      .apexcharts-zoom-rect,
+      .no-pointer-events {
+        pointer-events: none;
+      }
+
+      .apexcharts-tooltip-active .apexcharts-marker {
+        transition: 0.15s ease all;
+      }
+
+      .apexcharts-radar-series .apexcharts-yaxis {
+        pointer-events: none;
+      }
+
+      .resize-triggers {
+        animation: 1ms resizeanim;
+        visibility: hidden;
+        opacity: 0;
+        height: 100%;
+        width: 100%;
+        overflow: hidden;
+      }
+
+      .contract-trigger:before,
+      .resize-triggers,
+      .resize-triggers > div {
+        content: " ";
+        display: block;
+        position: absolute;
+        top: 0;
+        left: 0;
+      }
+
+      .resize-triggers > div {
+        height: 100%;
+        width: 100%;
+        background: #eee;
+        overflow: auto;
+      }
+
+      .contract-trigger:before {
+        overflow: hidden;
+        width: 200%;
+        height: 200%;
+      }
+
+      .apexcharts-bar-goals-markers {
+        pointer-events: none;
+      }
+
+      .apexcharts-bar-shadows {
+        pointer-events: none;
+      }
+
+      .apexcharts-rangebar-goals-markers {
+        pointer-events: none;
+      }
+
+      .apexcharts-disable-transitions * {
+        transition: none !important;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="content">
+      <!-- Breadcrumb -->
+      <div
+        class="d-md-flex d-block align-items-center justify-content-between page-breadcrumb mb-3"
+      >
+        <div class="my-auto mb-2">
+          <h2 class="mb-1">Employee</h2>
+          <nav>
+            <ol class="breadcrumb mb-0">
+              <li class="breadcrumb-item">
+                <a
+                  href="https://smarthr.dreamstechnologies.com/laravel/template/public/index"
+                  ><i class="ti ti-smart-home"></i
+                ></a>
+              </li>
+              <li class="breadcrumb-item">Employee</li>
+              <li class="breadcrumb-item active" aria-current="page">
+                Employee Grid
+              </li>
+            </ol>
+          </nav>
+        </div>
+        <div
+          class="d-flex my-xl-auto right-content align-items-center flex-wrap"
+        >
+          <div class="me-2 mb-2">
+            <div
+              class="d-flex align-items-center border bg-white rounded p-1 me-2 icon-list"
+            >
+              <a
+                href="https://smarthr.dreamstechnologies.com/laravel/template/public/employees"
+                class="btn btn-icon btn-sm me-1"
+                ><i class="ti ti-list-tree"></i
+              ></a>
+              <a
+                href="https://smarthr.dreamstechnologies.com/laravel/template/public/employees-grid"
+                class="btn btn-icon btn-sm active bg-primary text-white"
+                ><i class="ti ti-layout-grid"></i
+              ></a>
+            </div>
+          </div>
+          <div class="me-2 mb-2">
+            <div class="dropdown">
+              <a
+                href="javascript:void(0);"
+                class="dropdown-toggle btn btn-white d-inline-flex align-items-center"
+                data-bs-toggle="dropdown"
+              >
+                <i class="ti ti-file-export me-1"></i>Export
+              </a>
+              <ul class="dropdown-menu dropdown-menu-end p-3">
+                <li>
+                  <a href="javascript:void(0);" class="dropdown-item rounded-1"
+                    ><i class="ti ti-file-type-pdf me-1"></i>Export as PDF</a
+                  >
+                </li>
+                <li>
+                  <a href="javascript:void(0);" class="dropdown-item rounded-1"
+                    ><i class="ti ti-file-type-xls me-1"></i>Export as Excel
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="mb-2">
+            <a
+              href="#"
+              data-bs-toggle="modal"
+              data-bs-target="#add_employee"
+              class="btn btn-primary d-flex align-items-center"
+              ><i class="ti ti-circle-plus me-2"></i>Add Employee</a
+            >
+          </div>
+          <div class="head-icons ms-2">
+            <a
+              href="javascript:void(0);"
+              class=""
+              data-bs-toggle="tooltip"
+              data-bs-placement="top"
+              data-bs-original-title="Collapse"
+              id="collapse-header"
+            >
+              <i class="ti ti-chevrons-up"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <!-- /Breadcrumb -->
+
+      <div class="row">
+        <!-- Total Plans -->
+        <div class="col-lg-3 col-md-6 d-flex">
+          <div class="card flex-fill">
+            <div
+              class="card-body d-flex align-items-center justify-content-between"
+            >
+              <div class="d-flex align-items-center overflow-hidden">
+                <div>
+                  <span class="avatar avatar-lg bg-dark rounded-circle"
+                    ><i class="ti ti-users"></i
+                  ></span>
+                </div>
+                <div class="ms-2 overflow-hidden">
+                  <p class="fs-12 fw-medium mb-1 text-truncate">
+                    Total Employee
+                  </p>
+                  <h4>1007</h4>
+                </div>
+              </div>
+              <div>
+                <span class="badge badge-soft-purple badge-sm fw-normal">
+                  <i class="ti ti-arrow-wave-right-down"></i>
+                  +19.01%
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- /Total Plans -->
+
+        <!-- Total Plans -->
+        <div class="col-lg-3 col-md-6 d-flex">
+          <div class="card flex-fill">
+            <div
+              class="card-body d-flex align-items-center justify-content-between"
+            >
+              <div class="d-flex align-items-center overflow-hidden">
+                <div>
+                  <span class="avatar avatar-lg bg-success rounded-circle"
+                    ><i class="ti ti-user-share"></i
+                  ></span>
+                </div>
+                <div class="ms-2 overflow-hidden">
+                  <p class="fs-12 fw-medium mb-1 text-truncate">Active</p>
+                  <h4>1007</h4>
+                </div>
+              </div>
+              <div>
+                <span class="badge badge-soft-primary badge-sm fw-normal">
+                  <i class="ti ti-arrow-wave-right-down"></i>
+                  +19.01%
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- /Total Plans -->
+
+        <!-- Inactive Plans -->
+        <div class="col-lg-3 col-md-6 d-flex">
+          <div class="card flex-fill">
+            <div
+              class="card-body d-flex align-items-center justify-content-between"
+            >
+              <div class="d-flex align-items-center overflow-hidden">
+                <div>
+                  <span class="avatar avatar-lg bg-danger rounded-circle"
+                    ><i class="ti ti-user-pause"></i
+                  ></span>
+                </div>
+                <div class="ms-2 overflow-hidden">
+                  <p class="fs-12 fw-medium mb-1 text-truncate">InActive</p>
+                  <h4>1007</h4>
+                </div>
+              </div>
+              <div>
+                <span class="badge badge-soft-dark badge-sm fw-normal">
+                  <i class="ti ti-arrow-wave-right-down"></i>
+                  +19.01%
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- /Inactive Companies -->
+
+        <!-- No of Plans  -->
+        <div class="col-lg-3 col-md-6 d-flex">
+          <div class="card flex-fill">
+            <div
+              class="card-body d-flex align-items-center justify-content-between"
+            >
+              <div class="d-flex align-items-center overflow-hidden">
+                <div>
+                  <span class="avatar avatar-lg bg-info rounded-circle"
+                    ><i class="ti ti-user-plus"></i
+                  ></span>
+                </div>
+                <div class="ms-2 overflow-hidden">
+                  <p class="fs-12 fw-medium mb-1 text-truncate">New Joiners</p>
+                  <h4>67</h4>
+                </div>
+              </div>
+              <div>
+                <span class="badge badge-soft-secondary badge-sm fw-normal">
+                  <i class="ti ti-arrow-wave-right-down"></i>
+                  +19.01%
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- /No of Plans -->
+      </div>
+      <div class="card">
+        <div class="card-body p-3">
+          <div
+            class="d-flex align-items-center justify-content-between flex-wrap row-gap-3"
+          >
+            <h5>Employees Grid</h5>
+            <div class="d-flex align-items-center flex-wrap row-gap-3">
+              <div class="dropdown me-3">
+                <a
+                  href="javascript:void(0);"
+                  class="dropdown-toggle btn btn-white d-inline-flex align-items-center"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Designation
+                </a>
+                <ul class="dropdown-menu dropdown-menu-end p-3" style="">
+                  <li>
+                    <a
+                      href="javascript:void(0);"
+                      class="dropdown-item rounded-1"
+                      >Finance</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="javascript:void(0);"
+                      class="dropdown-item rounded-1"
+                      >Developer</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="javascript:void(0);"
+                      class="dropdown-item rounded-1"
+                      >Executive</a
+                    >
+                  </li>
+                </ul>
+              </div>
+              <div class="dropdown">
+                <a
+                  href="javascript:void(0);"
+                  class="dropdown-toggle btn btn-white d-inline-flex align-items-center"
+                  data-bs-toggle="dropdown"
+                >
+                  Sort By : Last 7 Days
+                </a>
+                <ul class="dropdown-menu dropdown-menu-end p-3">
+                  <li>
+                    <a
+                      href="javascript:void(0);"
+                      class="dropdown-item rounded-1"
+                      >Last 7 Days</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="javascript:void(0);"
+                      class="dropdown-item rounded-1"
+                      >Ascending</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Clients Grid -->
+      <div class="row">
+        <div class="col-xl-3 col-lg-4 col-md-6">
+          <div class="card">
+            <div class="card-body">
+              <div
+                class="d-flex justify-content-between align-items-start mb-2"
+              >
+                <div class="form-check form-check-md">
+                  <input class="form-check-input" type="checkbox" />
+                </div>
+                <div>
+                  <a
+                    href="https://smarthr.dreamstechnologies.com/laravel/template/public/employee-details"
+                    class="avatar avatar-xl avatar-rounded online border p-1 border-primary rounded-circle"
+                  >
+                    <img
+                      src="https://smarthr.dreamstechnologies.com/laravel/template/public/build/img/users/user-32.jpg"
+                      class="img-fluid h-auto w-auto"
+                      alt="img"
+                    />
+                  </a>
+                </div>
+                <div class="dropdown">
+                  <button
+                    class="btn btn-icon btn-sm rounded-circle"
+                    type="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                    fdprocessedid="vijncl"
+                  >
+                    <i class="ti ti-dots-vertical"></i>
+                  </button>
+                  <ul class="dropdown-menu dropdown-menu-end p-3">
+                    <li>
+                      <a
+                        class="dropdown-item rounded-1"
+                        href="javascript:void(0);"
+                        data-bs-toggle="modal"
+                        data-bs-target="#edit_employee"
+                      >
+                        <i class="ti ti-edit me-1"></i>Edit
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        class="dropdown-item rounded-1"
+                        href="javascript:void(0);"
+                        data-bs-toggle="modal"
+                        data-bs-target="#delete_modal"
+                        ><i class="ti ti-trash me-1"></i>Delete</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="text-center mb-3">
+                <h6 class="mb-1">
+                  <a
+                    href="https://smarthr.dreamstechnologies.com/laravel/template/public/employee-details"
+                    >Anthony Lewis</a
+                  >
+                </h6>
+                <span class="badge bg-pink-transparent fs-10 fw-medium"
+                  >Software Developer</span
+                >
+              </div>
+              <div class="row text-center">
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Projects</span>
+                    <h6 class="fw-medium">20</h6>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Done</span>
+                    <h6 class="fw-medium">13</h6>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Progress</span>
+                    <h6 class="fw-medium">7</h6>
+                  </div>
+                </div>
+              </div>
+              <p class="mb-2 text-center">
+                Productivity : <span class="text-purple"> 65%</span>
+              </p>
+              <div class="progress progress-xs mb-2">
+                <div
+                  class="progress-bar bg-purple"
+                  role="progressbar"
+                  style="width: 65%"
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-3 col-lg-4 col-md-6">
+          <div class="card">
+            <div class="card-body">
+              <div
+                class="d-flex justify-content-between align-items-start mb-2"
+              >
+                <div class="form-check form-check-md">
+                  <input class="form-check-input" type="checkbox" />
+                </div>
+                <div>
+                  <a
+                    href="https://smarthr.dreamstechnologies.com/laravel/template/public/employee-details"
+                    class="avatar avatar-xl avatar-rounded online border p-1 border-primary rounded-circle"
+                  >
+                    <img
+                      src="https://smarthr.dreamstechnologies.com/laravel/template/public/build/img/users/user-09.jpg"
+                      class="img-fluid h-auto w-auto"
+                      alt="img"
+                    />
+                  </a>
+                </div>
+                <div class="dropdown">
+                  <button
+                    class="btn btn-icon btn-sm rounded-circle"
+                    type="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                    fdprocessedid="bup6a2b"
+                  >
+                    <i class="ti ti-dots-vertical"></i>
+                  </button>
+                  <ul class="dropdown-menu dropdown-menu-end p-3">
+                    <li>
+                      <a
+                        class="dropdown-item rounded-1"
+                        href="javascript:void(0);"
+                        data-bs-toggle="modal"
+                        data-bs-target="#edit_employee"
+                      >
+                        <i class="ti ti-edit me-1"></i>Edit
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        class="dropdown-item rounded-1"
+                        href="javascript:void(0);"
+                        data-bs-toggle="modal"
+                        data-bs-target="#delete_modal"
+                        ><i class="ti ti-trash me-1"></i>Delete</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="text-center mb-3">
+                <h6 class="mb-1">
+                  <a
+                    href="https://smarthr.dreamstechnologies.com/laravel/template/public/employee-details"
+                    >Brian Villalobos</a
+                  >
+                </h6>
+                <span class="badge badge-purple-transparent fs-10 fw-medium"
+                  >Developer</span
+                >
+              </div>
+              <div class="row text-center">
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Projects</span>
+                    <h6 class="fw-medium">30</h6>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Done</span>
+                    <h6 class="fw-medium">10</h6>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Progress</span>
+                    <h6 class="fw-medium">20</h6>
+                  </div>
+                </div>
+              </div>
+              <p class="mb-2 text-center">
+                Productivity : <span class="text-warning"> 30%</span>
+              </p>
+              <div class="progress progress-xs mb-2">
+                <div
+                  class="progress-bar bg-warning"
+                  role="progressbar"
+                  style="width: 30%"
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-3 col-lg-4 col-md-6">
+          <div class="card">
+            <div class="card-body">
+              <div
+                class="d-flex justify-content-between align-items-start mb-2"
+              >
+                <div class="form-check form-check-md">
+                  <input class="form-check-input" type="checkbox" />
+                </div>
+                <div>
+                  <a
+                    href="https://smarthr.dreamstechnologies.com/laravel/template/public/employee-details"
+                    class="avatar avatar-xl avatar-rounded online border p-1 border-primary rounded-circle"
+                  >
+                    <img
+                      src="https://smarthr.dreamstechnologies.com/laravel/template/public/build/img/users/user-01.jpg"
+                      class="img-fluid h-auto w-auto"
+                      alt="img"
+                    />
+                  </a>
+                </div>
+                <div class="dropdown">
+                  <button
+                    class="btn btn-icon btn-sm rounded-circle"
+                    type="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                    fdprocessedid="xv1nbl"
+                  >
+                    <i class="ti ti-dots-vertical"></i>
+                  </button>
+                  <ul class="dropdown-menu dropdown-menu-end p-3">
+                    <li>
+                      <a
+                        class="dropdown-item rounded-1"
+                        href="javascript:void(0);"
+                        data-bs-toggle="modal"
+                        data-bs-target="#edit_employee"
+                      >
+                        <i class="ti ti-edit me-1"></i>Edit
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        class="dropdown-item rounded-1"
+                        href="javascript:void(0);"
+                        data-bs-toggle="modal"
+                        data-bs-target="#delete_modal"
+                        ><i class="ti ti-trash me-1"></i>Delete</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="text-center mb-3">
+                <h6 class="mb-1">
+                  <a
+                    href="https://smarthr.dreamstechnologies.com/laravel/template/public/employee-details"
+                    >Harvey Smith</a
+                  >
+                </h6>
+                <span class="badge badge-purple-transparent fs-10 fw-medium"
+                  >Developer</span
+                >
+              </div>
+              <div class="row text-center">
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Projects</span>
+                    <h6 class="fw-medium">25</h6>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Done</span>
+                    <h6 class="fw-medium">7</h6>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Progress</span>
+                    <h6 class="fw-medium">18</h6>
+                  </div>
+                </div>
+              </div>
+              <p class="mb-2 text-center">
+                Productivity : <span class="text-danger"> 20%</span>
+              </p>
+              <div class="progress progress-xs mb-2">
+                <div
+                  class="progress-bar bg-danger"
+                  role="progressbar"
+                  style="width: 20%"
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-3 col-lg-4 col-md-6">
+          <div class="card">
+            <div class="card-body">
+              <div
+                class="d-flex justify-content-between align-items-start mb-2"
+              >
+                <div class="form-check form-check-md">
+                  <input class="form-check-input" type="checkbox" />
+                </div>
+                <div>
+                  <a
+                    href="https://smarthr.dreamstechnologies.com/laravel/template/public/employee-details"
+                    class="avatar avatar-xl avatar-rounded online border p-1 border-primary rounded-circle"
+                  >
+                    <img
+                      src="https://smarthr.dreamstechnologies.com/laravel/template/public/build/img/users/user-33.jpg"
+                      class="img-fluid h-auto w-auto"
+                      alt="img"
+                    />
+                  </a>
+                </div>
+                <div class="dropdown">
+                  <button
+                    class="btn btn-icon btn-sm rounded-circle"
+                    type="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                    fdprocessedid="u1oaz"
+                  >
+                    <i class="ti ti-dots-vertical"></i>
+                  </button>
+                  <ul class="dropdown-menu dropdown-menu-end p-3">
+                    <li>
+                      <a
+                        class="dropdown-item rounded-1"
+                        href="javascript:void(0);"
+                        data-bs-toggle="modal"
+                        data-bs-target="#edit_employee"
+                      >
+                        <i class="ti ti-edit me-1"></i>Edit
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        class="dropdown-item rounded-1"
+                        href="javascript:void(0);"
+                        data-bs-toggle="modal"
+                        data-bs-target="#delete_modal"
+                        ><i class="ti ti-trash me-1"></i>Delete</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="text-center mb-3">
+                <h6 class="mb-1">
+                  <a
+                    href="https://smarthr.dreamstechnologies.com/laravel/template/public/employee-details"
+                    >Stephan Peralt</a
+                  >
+                </h6>
+                <span class="badge badge-dark-transparent fs-10 fw-medium"
+                  >Software Developer</span
+                >
+              </div>
+              <div class="row text-center">
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Projects</span>
+                    <h6 class="fw-medium">15</h6>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Done</span>
+                    <h6 class="fw-medium">13</h6>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Progress</span>
+                    <h6 class="fw-medium">2</h6>
+                  </div>
+                </div>
+              </div>
+              <p class="mb-2 text-center">
+                Productivity : <span class="text-success"> 90%</span>
+              </p>
+              <div class="progress progress-xs mb-2">
+                <div
+                  class="progress-bar bg-success"
+                  role="progressbar"
+                  style="width: 90%"
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-3 col-lg-4 col-md-6">
+          <div class="card">
+            <div class="card-body">
+              <div
+                class="d-flex justify-content-between align-items-start mb-2"
+              >
+                <div class="form-check form-check-md">
+                  <input class="form-check-input" type="checkbox" />
+                </div>
+                <div>
+                  <a
+                    href="https://smarthr.dreamstechnologies.com/laravel/template/public/employee-details"
+                    class="avatar avatar-xl avatar-rounded online border p-1 border-primary rounded-circle"
+                  >
+                    <img
+                      src="https://smarthr.dreamstechnologies.com/laravel/template/public/build/img/users/user-34.jpg"
+                      class="img-fluid h-auto w-auto"
+                      alt="img"
+                    />
+                  </a>
+                </div>
+                <div class="dropdown">
+                  <button
+                    class="btn btn-icon btn-sm rounded-circle"
+                    type="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                    fdprocessedid="d9vn2"
+                  >
+                    <i class="ti ti-dots-vertical"></i>
+                  </button>
+                  <ul class="dropdown-menu dropdown-menu-end p-3">
+                    <li>
+                      <a
+                        class="dropdown-item rounded-1"
+                        href="javascript:void(0);"
+                        data-bs-toggle="modal"
+                        data-bs-target="#edit_employee"
+                      >
+                        <i class="ti ti-edit me-1"></i>Edit
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        class="dropdown-item rounded-1"
+                        href="javascript:void(0);"
+                        data-bs-toggle="modal"
+                        data-bs-target="#delete_modal"
+                        ><i class="ti ti-trash me-1"></i>Delete</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="text-center mb-3">
+                <h6 class="mb-1">
+                  <a
+                    href="https://smarthr.dreamstechnologies.com/laravel/template/public/employee-details"
+                    >Doglas Martini</a
+                  >
+                </h6>
+                <span class="badge badge-secondary-transparent fs-10 fw-medium"
+                  >Full Stack Developer</span
+                >
+              </div>
+              <div class="row text-center">
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Projects</span>
+                    <h6 class="fw-medium">15</h6>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Done</span>
+                    <h6 class="fw-medium">2</h6>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Progress</span>
+                    <h6 class="fw-medium">13</h6>
+                  </div>
+                </div>
+              </div>
+              <p class="mb-2 text-center">
+                Productivity : <span class="text-danger"> 10%</span>
+              </p>
+              <div class="progress progress-xs mb-2">
+                <div
+                  class="progress-bar bg-danger"
+                  role="progressbar"
+                  style="width: 10%"
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-3 col-lg-4 col-md-6">
+          <div class="card">
+            <div class="card-body">
+              <div
+                class="d-flex justify-content-between align-items-start mb-2"
+              >
+                <div class="form-check form-check-md">
+                  <input class="form-check-input" type="checkbox" />
+                </div>
+                <div>
+                  <a
+                    href="https://smarthr.dreamstechnologies.com/laravel/template/public/employee-details"
+                    class="avatar avatar-xl avatar-rounded online border p-1 border-primary rounded-circle"
+                  >
+                    <img
+                      src="https://smarthr.dreamstechnologies.com/laravel/template/public/build/img/users/user-02.jpg"
+                      class="img-fluid h-auto w-auto"
+                      alt="img"
+                    />
+                  </a>
+                </div>
+                <div class="dropdown">
+                  <button
+                    class="btn btn-icon btn-sm rounded-circle"
+                    type="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                    fdprocessedid="h9qj4g"
+                  >
+                    <i class="ti ti-dots-vertical"></i>
+                  </button>
+                  <ul class="dropdown-menu dropdown-menu-end p-3">
+                    <li>
+                      <a
+                        class="dropdown-item rounded-1"
+                        href="javascript:void(0);"
+                        data-bs-toggle="modal"
+                        data-bs-target="#edit_employee"
+                      >
+                        <i class="ti ti-edit me-1"></i>Edit
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        class="dropdown-item rounded-1"
+                        href="javascript:void(0);"
+                        data-bs-toggle="modal"
+                        data-bs-target="#delete_modal"
+                        ><i class="ti ti-trash me-1"></i>Delete</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="text-center mb-3">
+                <h6 class="mb-1">
+                  <a
+                    href="https://smarthr.dreamstechnologies.com/laravel/template/public/employee-details"
+                    >Linda Ray</a
+                  >
+                </h6>
+                <span class="badge bg-pink-transparent fs-10 fw-medium"
+                  >Software Developer</span
+                >
+              </div>
+              <div class="row text-center">
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Projects</span>
+                    <h6 class="fw-medium">20</h6>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Done</span>
+                    <h6 class="fw-medium">10</h6>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Progress</span>
+                    <h6 class="fw-medium">10</h6>
+                  </div>
+                </div>
+              </div>
+              <p class="mb-2 text-center">
+                Productivity : <span class="text-purple"> 50%</span>
+              </p>
+              <div class="progress progress-xs mb-2">
+                <div
+                  class="progress-bar bg-purple"
+                  role="progressbar"
+                  style="width: 50%"
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-3 col-lg-4 col-md-6">
+          <div class="card">
+            <div class="card-body">
+              <div
+                class="d-flex justify-content-between align-items-start mb-2"
+              >
+                <div class="form-check form-check-md">
+                  <input class="form-check-input" type="checkbox" />
+                </div>
+                <div>
+                  <a
+                    href="https://smarthr.dreamstechnologies.com/laravel/template/public/employee-details"
+                    class="avatar avatar-xl avatar-rounded online border p-1 border-primary rounded-circle"
+                  >
+                    <img
+                      src="https://smarthr.dreamstechnologies.com/laravel/template/public/build/img/users/user-35.jpg"
+                      class="img-fluid h-auto w-auto"
+                      alt="img"
+                    />
+                  </a>
+                </div>
+                <div class="dropdown">
+                  <button
+                    class="btn btn-icon btn-sm rounded-circle"
+                    type="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                    fdprocessedid="9qrpwe"
+                  >
+                    <i class="ti ti-dots-vertical"></i>
+                  </button>
+                  <ul class="dropdown-menu dropdown-menu-end p-3">
+                    <li>
+                      <a
+                        class="dropdown-item rounded-1"
+                        href="javascript:void(0);"
+                        data-bs-toggle="modal"
+                        data-bs-target="#edit_employee"
+                      >
+                        <i class="ti ti-edit me-1"></i>Edit
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        class="dropdown-item rounded-1"
+                        href="javascript:void(0);"
+                        data-bs-toggle="modal"
+                        data-bs-target="#delete_modal"
+                        ><i class="ti ti-trash me-1"></i>Delete</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="text-center mb-3">
+                <h6 class="mb-1">
+                  <a
+                    href="https://smarthr.dreamstechnologies.com/laravel/template/public/employee-details"
+                    >Elliot Murray</a
+                  >
+                </h6>
+                <span class="badge badge-purple-transparent fs-10 fw-medium"
+                  >Developer</span
+                >
+              </div>
+              <div class="row text-center">
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Projects</span>
+                    <h6 class="fw-medium">40</h6>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Done</span>
+                    <h6 class="fw-medium">35</h6>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Progress</span>
+                    <h6 class="fw-medium">5</h6>
+                  </div>
+                </div>
+              </div>
+              <p class="mb-2 text-center">
+                Productivity : <span class="text-success"> 93%</span>
+              </p>
+              <div class="progress progress-xs mb-2">
+                <div
+                  class="progress-bar bg-success"
+                  role="progressbar"
+                  style="width: 93%"
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-3 col-lg-4 col-md-6">
+          <div class="card">
+            <div class="card-body">
+              <div
+                class="d-flex justify-content-between align-items-start mb-2"
+              >
+                <div class="form-check form-check-md">
+                  <input class="form-check-input" type="checkbox" />
+                </div>
+                <div>
+                  <a
+                    href="https://smarthr.dreamstechnologies.com/laravel/template/public/employee-details"
+                    class="avatar avatar-xl avatar-rounded online border p-1 border-primary rounded-circle"
+                  >
+                    <img
+                      src="https://smarthr.dreamstechnologies.com/laravel/template/public/build/img/users/user-36.jpg"
+                      class="img-fluid h-auto w-auto"
+                      alt="img"
+                    />
+                  </a>
+                </div>
+                <div class="dropdown">
+                  <button
+                    class="btn btn-icon btn-sm rounded-circle"
+                    type="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                    fdprocessedid="f2um48"
+                  >
+                    <i class="ti ti-dots-vertical"></i>
+                  </button>
+                  <ul class="dropdown-menu dropdown-menu-end p-3">
+                    <li>
+                      <a
+                        class="dropdown-item rounded-1"
+                        href="javascript:void(0);"
+                        data-bs-toggle="modal"
+                        data-bs-target="#edit_employee"
+                      >
+                        <i class="ti ti-edit me-1"></i>Edit
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        class="dropdown-item rounded-1"
+                        href="javascript:void(0);"
+                        data-bs-toggle="modal"
+                        data-bs-target="#delete_modal"
+                        ><i class="ti ti-trash me-1"></i>Delete</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="text-center mb-3">
+                <h6 class="mb-1">
+                  <a
+                    href="https://smarthr.dreamstechnologies.com/laravel/template/public/employee-details"
+                    >Rebecca Smtih</a
+                  >
+                </h6>
+                <span class="badge badge-soft-skyblue fs-10 fw-medium"
+                  >Tester</span
+                >
+              </div>
+              <div class="row text-center">
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Projects</span>
+                    <h6 class="fw-medium">30</h6>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Done</span>
+                    <h6 class="fw-medium">22</h6>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Progress</span>
+                    <h6 class="fw-medium">8</h6>
+                  </div>
+                </div>
+              </div>
+              <p class="mb-2 text-center">
+                Productivity : <span class="text-pink"> 80%</span>
+              </p>
+              <div class="progress progress-xs mb-2">
+                <div
+                  class="progress-bar bg-pink"
+                  role="progressbar"
+                  style="width: 80%"
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-3 col-lg-4 col-md-6">
+          <div class="card">
+            <div class="card-body">
+              <div
+                class="d-flex justify-content-between align-items-start mb-2"
+              >
+                <div class="form-check form-check-md">
+                  <input class="form-check-input" type="checkbox" />
+                </div>
+                <div>
+                  <a
+                    href="https://smarthr.dreamstechnologies.com/laravel/template/public/employee-details"
+                    class="avatar avatar-xl avatar-rounded online border p-1 border-primary rounded-circle"
+                  >
+                    <img
+                      src="https://smarthr.dreamstechnologies.com/laravel/template/public/build/img/users/user-37.jpg"
+                      class="img-fluid h-auto w-auto"
+                      alt="img"
+                    />
+                  </a>
+                </div>
+                <div class="dropdown">
+                  <button
+                    class="btn btn-icon btn-sm rounded-circle"
+                    type="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                    fdprocessedid="x2bez"
+                  >
+                    <i class="ti ti-dots-vertical"></i>
+                  </button>
+                  <ul class="dropdown-menu dropdown-menu-end p-3">
+                    <li>
+                      <a
+                        class="dropdown-item rounded-1"
+                        href="javascript:void(0);"
+                        data-bs-toggle="modal"
+                        data-bs-target="#edit_employee"
+                      >
+                        <i class="ti ti-edit me-1"></i>Edit
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        class="dropdown-item rounded-1"
+                        href="javascript:void(0);"
+                        data-bs-toggle="modal"
+                        data-bs-target="#delete_modal"
+                        ><i class="ti ti-trash me-1"></i>Delete</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="text-center mb-3">
+                <h6 class="mb-1">
+                  <a
+                    href="https://smarthr.dreamstechnologies.com/laravel/template/public/employee-details"
+                    >Connie Waters</a
+                  >
+                </h6>
+                <span class="badge bg-pink-transparent fs-10 fw-medium"
+                  >Software Developer</span
+                >
+              </div>
+              <div class="row text-center">
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Projects</span>
+                    <h6 class="fw-medium">25</h6>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Done</span>
+                    <h6 class="fw-medium">11</h6>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Progress</span>
+                    <h6 class="fw-medium">14</h6>
+                  </div>
+                </div>
+              </div>
+              <p class="mb-2 text-center">
+                Productivity : <span class="text-warning"> 35%</span>
+              </p>
+              <div class="progress progress-xs mb-2">
+                <div
+                  class="progress-bar bg-warning"
+                  role="progressbar"
+                  style="width: 35%"
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-3 col-lg-4 col-md-6">
+          <div class="card">
+            <div class="card-body">
+              <div
+                class="d-flex justify-content-between align-items-start mb-2"
+              >
+                <div class="form-check form-check-md">
+                  <input class="form-check-input" type="checkbox" />
+                </div>
+                <div>
+                  <a
+                    href="https://smarthr.dreamstechnologies.com/laravel/template/public/employee-details"
+                    class="avatar avatar-xl avatar-rounded online border p-1 border-primary rounded-circle"
+                  >
+                    <img
+                      src="https://smarthr.dreamstechnologies.com/laravel/template/public/build/img/users/user-38.jpg"
+                      class="img-fluid h-auto w-auto"
+                      alt="img"
+                    />
+                  </a>
+                </div>
+                <div class="dropdown">
+                  <button
+                    class="btn btn-icon btn-sm rounded-circle"
+                    type="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                    fdprocessedid="ejbx2"
+                  >
+                    <i class="ti ti-dots-vertical"></i>
+                  </button>
+                  <ul class="dropdown-menu dropdown-menu-end p-3">
+                    <li>
+                      <a
+                        class="dropdown-item rounded-1"
+                        href="javascript:void(0);"
+                        data-bs-toggle="modal"
+                        data-bs-target="#edit_employee"
+                      >
+                        <i class="ti ti-edit me-1"></i>Edit
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        class="dropdown-item rounded-1"
+                        href="javascript:void(0);"
+                        data-bs-toggle="modal"
+                        data-bs-target="#delete_modal"
+                        ><i class="ti ti-trash me-1"></i>Delete</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="text-center mb-3">
+                <h6 class="mb-1">
+                  <a
+                    href="https://smarthr.dreamstechnologies.com/laravel/template/public/employee-details"
+                    >Lori Broaddus</a
+                  >
+                </h6>
+                <span class="badge badge-secondary-transparent fs-10 fw-medium"
+                  >Full Stack Developer</span
+                >
+              </div>
+              <div class="row text-center">
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Projects</span>
+                    <h6 class="fw-medium">40</h6>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Done</span>
+                    <h6 class="fw-medium">27</h6>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Progress</span>
+                    <h6 class="fw-medium">16</h6>
+                  </div>
+                </div>
+              </div>
+              <p class="mb-2 text-center">
+                Productivity : <span class="text-pink"> 75%</span>
+              </p>
+              <div class="progress progress-xs mb-2">
+                <div
+                  class="progress-bar bg-pink"
+                  role="progressbar"
+                  style="width: 75%"
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-3 col-lg-4 col-md-6">
+          <div class="card">
+            <div class="card-body">
+              <div
+                class="d-flex justify-content-between align-items-start mb-2"
+              >
+                <div class="form-check form-check-md">
+                  <input class="form-check-input" type="checkbox" />
+                </div>
+                <div>
+                  <a
+                    href="https://smarthr.dreamstechnologies.com/laravel/template/public/employee-details"
+                    class="avatar avatar-xl avatar-rounded online border p-1 border-primary rounded-circle"
+                  >
+                    <img
+                      src="https://smarthr.dreamstechnologies.com/laravel/template/public/build/img/users/user-30.jpg"
+                      class="img-fluid h-auto w-auto"
+                      alt="img"
+                    />
+                  </a>
+                </div>
+                <div class="dropdown">
+                  <button
+                    class="btn btn-icon btn-sm rounded-circle"
+                    type="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                    fdprocessedid="6d7nnc"
+                  >
+                    <i class="ti ti-dots-vertical"></i>
+                  </button>
+                  <ul class="dropdown-menu dropdown-menu-end p-3">
+                    <li>
+                      <a
+                        class="dropdown-item rounded-1"
+                        href="javascript:void(0);"
+                        data-bs-toggle="modal"
+                        data-bs-target="#edit_employee"
+                      >
+                        <i class="ti ti-edit me-1"></i>Edit
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        class="dropdown-item rounded-1"
+                        href="javascript:void(0);"
+                        data-bs-toggle="modal"
+                        data-bs-target="#delete_modal"
+                        ><i class="ti ti-trash me-1"></i>Delete</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="text-center mb-3">
+                <h6 class="mb-1">
+                  <a
+                    href="https://smarthr.dreamstechnologies.com/laravel/template/public/employee-details"
+                    >Trent Frazier</a
+                  >
+                </h6>
+                <span class="badge bg-pink-transparent fs-10 fw-medium"
+                  >Software Developer</span
+                >
+              </div>
+              <div class="row text-center">
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Projects</span>
+                    <h6 class="fw-medium">30</h6>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Done</span>
+                    <h6 class="fw-medium">17</h6>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Progress</span>
+                    <h6 class="fw-medium">13</h6>
+                  </div>
+                </div>
+              </div>
+              <p class="mb-2 text-center">
+                Productivity : <span class="text-purple"> 60%</span>
+              </p>
+              <div class="progress progress-xs mb-2">
+                <div
+                  class="progress-bar bg-purple"
+                  role="progressbar"
+                  style="width: 60%"
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-3 col-lg-4 col-md-6">
+          <div class="card">
+            <div class="card-body">
+              <div
+                class="d-flex justify-content-between align-items-start mb-2"
+              >
+                <div class="form-check form-check-md">
+                  <input class="form-check-input" type="checkbox" />
+                </div>
+                <div>
+                  <a
+                    href="https://smarthr.dreamstechnologies.com/laravel/template/public/employee-details"
+                    class="avatar avatar-xl avatar-rounded online border p-1 border-primary rounded-circle"
+                  >
+                    <img
+                      src="https://smarthr.dreamstechnologies.com/laravel/template/public/build/img/users/user-31.jpg"
+                      class="img-fluid h-auto w-auto"
+                      alt="img"
+                    />
+                  </a>
+                </div>
+                <div class="dropdown">
+                  <button
+                    class="btn btn-icon btn-sm rounded-circle"
+                    type="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                    fdprocessedid="46y0ra"
+                  >
+                    <i class="ti ti-dots-vertical"></i>
+                  </button>
+                  <ul class="dropdown-menu dropdown-menu-end p-3">
+                    <li>
+                      <a
+                        class="dropdown-item rounded-1"
+                        href="javascript:void(0);"
+                        data-bs-toggle="modal"
+                        data-bs-target="#edit_employee"
+                      >
+                        <i class="ti ti-edit me-1"></i>Edit
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        class="dropdown-item rounded-1"
+                        href="javascript:void(0);"
+                        data-bs-toggle="modal"
+                        data-bs-target="#delete_modal"
+                        ><i class="ti ti-trash me-1"></i>Delete</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <div class="text-center mb-3">
+                <h6 class="mb-1">
+                  <a
+                    href="https://smarthr.dreamstechnologies.com/laravel/template/public/employee-details"
+                    >Norene Valle</a
+                  >
+                </h6>
+                <span class="badge bg-danger-transparent fs-10 fw-medium"
+                  >Trainee</span
+                >
+              </div>
+              <div class="row text-center">
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Projects</span>
+                    <h6 class="fw-medium">10</h6>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Done</span>
+                    <h6 class="fw-medium">1</h6>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="mb-3">
+                    <span class="fs-12">Progress</span>
+                    <h6 class="fw-medium">9</h6>
+                  </div>
+                </div>
+              </div>
+              <p class="mb-2 text-center">
+                Productivity : <span class="text-danger"> 10%</span>
+              </p>
+              <div class="progress progress-xs mb-2">
+                <div
+                  class="progress-bar bg-danger"
+                  role="progressbar"
+                  style="width: 10%"
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-12">
+          <div class="text-center mb-4">
+            <a href="#" class="btn btn-primary"
+              ><i class="ti ti-loader-3 me-1"></i>Load More</a
+            >
+          </div>
+        </div>
+      </div>
+      <!-- /Clients Grid -->
+    </div>
+  </body>
+</html>
